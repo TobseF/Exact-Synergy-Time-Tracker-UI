@@ -1,6 +1,11 @@
-# Arbeitstage Ermittler (Time Tracking)
+# Synergy Timer Tracker UI
 
-Ein Tool zur einfachen Ermittlung von Arbeitstagen in einem Monat, unter Berücksichtigung von Feiertagen (Baden-Württemberg) und Urlaubstagen.
+Ein Tool zur einfachen Ermittlung von Arbeitstagen in einem Monat, 
+unter Berücksichtigung von Feiertagen (Baden-Württemberg) und Urlaubstagen.  
+Frontend für das [Exact-Synergy-Time-Tracker](https://github.com/TobseF/Exact-Synergy-Time-Tracker) Script.
+
+![zeiterfassung.png](docs/zeiterfassung.png)
+
 
 ## Features
 
